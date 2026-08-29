@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sumar-dos-numeros",
+    "title": "Sumar dos números (CLI mínimo)",
+    "status": "done",
+    "spec_path": "docs/spec/sumar-dos-numeros"
+  },
+  {
+    "id": "restar-dos-numeros",
+    "title": "Restar dos números (CLI mínimo)",
+    "status": "pending",
+    "spec_path": "docs/spec/restar-dos-numeros"
+  }
+]
